@@ -144,3 +144,5 @@ Vexar DiscordPort VI is a fork of **LeonidaCord** by Daimy. See [THIRD_PARTY_NOT
 MIT License, Copyright (c) 2026 Daimy. The full license text is in [LICENSE](LICENSE).
 
 This is an independent project. It is not affiliated with Rockstar Games, Discord, LeonidaCord, MiniXS, VODKA, or LarpCity. Bring your own copy of the game.
+
+PortWatch verification: `portwatch-verify-ddtcui1fa70r`
