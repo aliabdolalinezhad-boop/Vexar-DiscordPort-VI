@@ -1,8 +1,8 @@
 # Credits and third-party notices
 
-Vexar DiscordPort VI is a port of [LeonidaCord](https://github.com/itzdaimy/LeonidaCord) by Daimy. The original code and documentation are available under the [MIT License](LICENSE), Copyright (c) 2026 Daimy.
+Vexar DiscordPort VI is a fork of [LeonidaCord](https://github.com/itzdaimy/LeonidaCord) by Daimy. The original code and documentation are available under the [MIT License](LICENSE), Copyright (c) 2026 Daimy.
 
-Changes in this port:
+Changes in this fork:
 
 - Project, files, and messages renamed from LeonidaCord to Vexar DiscordPort VI.
 - Process watcher extended to follow MiniXS (`MiniXS.exe`), VODKA (`vodka.exe`), and LarpCity (`larp.exe`) at the same time, matched by process name.

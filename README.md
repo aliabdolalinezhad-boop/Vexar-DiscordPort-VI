@@ -4,7 +4,7 @@ Discord Rich Presence companion for Grand Theft Auto VI ports on Windows. When y
 
 The activity uses the official Grand Theft Auto VI application on Discord, so clicking the game card opens the real GTA VI page. If that application rejects the activity, the companion falls back automatically to the cover application with the GTA VI cover artwork.
 
-> **Ported from [LeonidaCord](https://github.com/itzdaimy/LeonidaCord) by Daimy.** Vexar DiscordPort VI is a fork of LeonidaCord. The Discord IPC code, session handling, and cover application come from LeonidaCord and are used under its MIT License. This fork adds detection for multiple ports and automatic fallback from the official GTA VI app to the cover app.
+> **A fork of [LeonidaCord](https://github.com/itzdaimy/LeonidaCord) by Daimy.** Vexar DiscordPort VI started from LeonidaCord and improves it with support for three game ports at the same time and automatic fallback from the official GTA VI app to the cover app. The Discord IPC code, session handling, and cover application come from LeonidaCord and are used under its MIT License.
 
 ## Features
 
@@ -139,6 +139,8 @@ To build the optional gameplay-text add-on, pass the [VISE](https://github.com/l
 
 ## Credits and license
 
-Vexar DiscordPort VI is a port of **LeonidaCord** (Copyright (c) 2026 Daimy, MIT License). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
+Vexar DiscordPort VI is a fork of **LeonidaCord** by Daimy. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
+
+MIT License, Copyright (c) 2026 Daimy. The full license text is in [LICENSE](LICENSE).
 
 This is an independent project. It is not affiliated with Rockstar Games, Discord, LeonidaCord, MiniXS, VODKA, or LarpCity. Bring your own copy of the game.
