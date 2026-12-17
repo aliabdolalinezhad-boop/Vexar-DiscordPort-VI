@@ -27,7 +27,9 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
 ## Use
 
 1. Download a release, or [build from source](#build-from-source).
-2. Put `VexarDiscordPortVI.exe` in one folder, for example `%LOCALAPPDATA%\VexarDiscordPortVI`. The `VexarDiscordPortVI.ini` file is optional; without it, the defaults are used.
+
+   From the ViceMods download page: unzip the package and run `install.bat`. It downloads `VexarDiscordPortVI.exe` v1.2.0 from GitHub, installs it to `%LOCALAPPDATA%\VexarDiscordPortVI`, and starts it. The popup window then lets you update to newer versions.
+2. Or put `VexarDiscordPortVI.exe` in one folder, for example `%LOCALAPPDATA%\VexarDiscordPortVI`. The `VexarDiscordPortVI.ini` file is optional; without it, the defaults are used.
 3. Double-click `VexarDiscordPortVI.exe`. A small **Installed successfully** window appears and the companion starts in the background. You can close the window; the companion keeps running.
 
    The window has an **Update from GitHub** button. It checks the latest release version on GitHub. If a newer version exists, it downloads the new `VexarDiscordPortVI.exe`, replaces the old file, and restarts the companion. If the installed version is already the latest one, it only shows a message.
