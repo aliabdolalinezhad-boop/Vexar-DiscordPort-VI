@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(VexarDiscordPortVI VERSION 1.1.0 LANGUAGES CXX)
+project(VexarDiscordPortVI VERSION 1.2.0 LANGUAGES CXX)
 
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 
@@ -17,7 +17,8 @@ target_link_libraries(VexarDiscordPortVIPresence PRIVATE VexarDiscordPortVIDisco
 
 add_executable(VexarDiscordPortVI WIN32 src/larp_presence.cpp assets/app.rc)
 target_include_directories(VexarDiscordPortVI PRIVATE assets)
-target_link_libraries(VexarDiscordPortVI PRIVATE VexarDiscordPortVIDiscord shell32)
+target_compile_definitions(VexarDiscordPortVI PRIVATE VEXAR_VERSION="${PROJECT_VERSION}")
+target_link_libraries(VexarDiscordPortVI PRIVATE VexarDiscordPortVIDiscord shell32 winhttp)
 
 # MinGW-w64 toolchains need -municode to resolve wWinMain.
 if(MINGW)

@@ -15,6 +15,7 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
 - Starts the timer when the game process starts and clears the card when it closes.
 - Keeps the original session timer if Discord reconnects or restarts during a session.
 - Uses the official GTA VI app on Discord first, and falls back to the cover app with artwork when the official app returns an error.
+- Shows a small "Installed successfully" window when you start it by double-click. The window has an **Update from GitHub** button: it first checks the latest release version, and only downloads and installs the new version when one exists.
 - Reads its settings from a plain INI file.
 
 ## Requirements
@@ -26,8 +27,12 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
 ## Use
 
 1. Download a release, or [build from source](#build-from-source).
-2. Put `VexarDiscordPortVI.exe` and `VexarDiscordPortVI.ini` in one folder, for example `%LOCALAPPDATA%\VexarDiscordPortVI`.
-3. Start the companion:
+2. Put `VexarDiscordPortVI.exe` in one folder, for example `%LOCALAPPDATA%\VexarDiscordPortVI`. The `VexarDiscordPortVI.ini` file is optional; without it, the defaults are used.
+3. Double-click `VexarDiscordPortVI.exe`. A small **Installed successfully** window appears and the companion starts in the background. You can close the window; the companion keeps running.
+
+   The window has an **Update from GitHub** button. It checks the latest release version on GitHub. If a newer version exists, it downloads the new `VexarDiscordPortVI.exe`, replaces the old file, and restarts the companion. If the installed version is already the latest one, it only shows a message.
+
+4. To start the companion with Windows without the popup window, press `Win+R`, run `shell:startup`, and create a shortcut to `VexarDiscordPortVI.exe` with the argument `--watch`:
 
    ```text
    VexarDiscordPortVI.exe --watch
@@ -39,7 +44,6 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
    VexarDiscordPortVI.exe --watch MiniXS.exe vodka.exe larp.exe victory-amd.exe
    ```
 
-4. To start the companion with Windows, press `Win+R`, run `shell:startup`, and create a shortcut to `VexarDiscordPortVI.exe` with the argument `--watch`.
 5. Open Discord, start the game from your port's launcher, and check your Discord profile.
 
 The companion writes `VexarDiscordPortVI.log` beside the executable. A working session logs:
