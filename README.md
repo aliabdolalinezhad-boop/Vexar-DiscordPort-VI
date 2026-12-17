@@ -1,5 +1,7 @@
 # Vexar DiscordPort VI
 
+![Vexar DiscordPort VI banner](assets/banner.png)
+
 Discord Rich Presence companion for Grand Theft Auto VI ports on Windows. When you start the game through **MiniXS**, **VODKA**, **LarpCity**, or **VIctory Bogdy**, your Discord profile shows **Grand Theft Auto VI** with the session timer.
 
 The activity uses the official Grand Theft Auto VI application on Discord, so clicking the game card opens the real GTA VI page. If that application rejects the activity, the companion falls back automatically to the cover application with the GTA VI cover artwork.
