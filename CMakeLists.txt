@@ -7,13 +7,16 @@ if(NOT WIN32 OR NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
     message(FATAL_ERROR "Vexar DiscordPort VI requires 64-bit Windows.")
 endif()
 
+enable_language(RC)
+
 add_library(VexarDiscordPortVIDiscord STATIC src/discord_presence.cpp)
 target_compile_features(VexarDiscordPortVIDiscord PUBLIC cxx_std_20)
 
 add_executable(VexarDiscordPortVIPresence src/presence.cpp)
 target_link_libraries(VexarDiscordPortVIPresence PRIVATE VexarDiscordPortVIDiscord)
 
-add_executable(VexarDiscordPortVI WIN32 src/larp_presence.cpp)
+add_executable(VexarDiscordPortVI WIN32 src/larp_presence.cpp assets/app.rc)
+target_include_directories(VexarDiscordPortVI PRIVATE assets)
 target_link_libraries(VexarDiscordPortVI PRIVATE VexarDiscordPortVIDiscord shell32)
 
 # MinGW-w64 toolchains need -municode to resolve wWinMain.
