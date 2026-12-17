@@ -45,7 +45,7 @@ constexpr auto refreshInterval = 15s;
 constexpr auto detailsUpdateInterval = 5s;
 
 // The supported game runners, one for each port. Matching is by process name, so any install folder works.
-constexpr std::wstring_view defaultTargets[] = {L"MiniXS.exe", L"vodka.exe", L"larp.exe"};
+constexpr std::wstring_view defaultTargets[] = {L"MiniXS.exe", L"vodka.exe", L"larp.exe", L"victory-amd.exe"};
 
 struct CloseWinHandle {
     void operator()(HANDLE handle) const {

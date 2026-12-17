@@ -1,14 +1,14 @@
 # Vexar DiscordPort VI
 
-Discord Rich Presence companion for Grand Theft Auto VI ports on Windows. When you start the game through **MiniXS**, **VODKA**, or **LarpCity**, your Discord profile shows **Grand Theft Auto VI** with the session timer.
+Discord Rich Presence companion for Grand Theft Auto VI ports on Windows. When you start the game through **MiniXS**, **VODKA**, **LarpCity**, or **VIctory Bogdy**, your Discord profile shows **Grand Theft Auto VI** with the session timer.
 
 The activity uses the official Grand Theft Auto VI application on Discord, so clicking the game card opens the real GTA VI page. If that application rejects the activity, the companion falls back automatically to the cover application with the GTA VI cover artwork.
 
-> **A fork of [LeonidaCord](https://github.com/itzdaimy/LeonidaCord) by Daimy.** Vexar DiscordPort VI started from LeonidaCord and improves it with support for three game ports at the same time and automatic fallback from the official GTA VI app to the cover app. The Discord IPC code, session handling, and cover application come from LeonidaCord and are used under its MIT License.
+> **A fork of [LeonidaCord](https://github.com/itzdaimy/LeonidaCord) by Daimy.** Vexar DiscordPort VI started from LeonidaCord and improves it with support for four game ports at the same time and automatic fallback from the official GTA VI app to the cover app. The Discord IPC code, session handling, and cover application come from LeonidaCord and are used under its MIT License.
 
 ## Features
 
-- Supports three ports at the same time: MiniXS (`MiniXS.exe`), VODKA (`vodka.exe`), and LarpCity (`larp.exe`).
+- Supports four ports at the same time: MiniXS (`MiniXS.exe`), VODKA (`vodka.exe`), LarpCity (`larp.exe`), and VIctory Bogdy (`victory-amd.exe`).
 - Finds the game process by name, so the port can be installed in any folder and on any drive.
 - Starts the timer when the game process starts and clears the card when it closes.
 - Keeps the original session timer if Discord reconnects or restarts during a session.
@@ -19,7 +19,7 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
 
 - Windows 10 or 11 x64.
 - The Discord desktop app with activity sharing enabled.
-- A working GTA VI port that runs as MiniXS, VODKA, or LarpCity. This project does not include any game files.
+- A working GTA VI port that runs as MiniXS, VODKA, LarpCity, or VIctory Bogdy. This project does not include any game files.
 
 ## Use
 
@@ -31,10 +31,10 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
    VexarDiscordPortVI.exe --watch
    ```
 
-   With no extra arguments, `--watch` follows `MiniXS.exe`, `vodka.exe`, and `larp.exe`. To follow other process names or a fixed path, pass them after `--watch`:
+   With no extra arguments, `--watch` follows `MiniXS.exe`, `vodka.exe`, `larp.exe`, and `victory-amd.exe`. To follow other process names or a fixed path, pass them after `--watch`:
 
    ```text
-   VexarDiscordPortVI.exe --watch MiniXS.exe vodka.exe larp.exe
+   VexarDiscordPortVI.exe --watch MiniXS.exe vodka.exe larp.exe victory-amd.exe
    ```
 
 4. To start the companion with Windows, press `Win+R`, run `shell:startup`, and create a shortcut to `VexarDiscordPortVI.exe` with the argument `--watch`.
@@ -43,7 +43,7 @@ The activity uses the official Grand Theft Auto VI application on Discord, so cl
 The companion writes `VexarDiscordPortVI.log` beside the executable. A working session logs:
 
 ```text
-Watching for MiniXS.exe, vodka.exe, larp.exe. Discord: official GTA VI app.
+Watching for MiniXS.exe, vodka.exe, larp.exe, victory-amd.exe. Discord: official GTA VI app.
 Attached to runner PID 1234 (vodka.exe). Session start: 1760000000.
 Discord acknowledged Rich Presence. App: official GTA VI app.
 ```
@@ -60,7 +60,7 @@ Edit `VexarDiscordPortVI.ini` beside the executable and restart the companion.
 
 ```ini
 ; Vexar DiscordPort VI
-; Discord Rich Presence for MiniXS, VODKA and LarpCity
+; Discord Rich Presence for MiniXS, VODKA, LarpCity and VIctory Bogdy
 ;
 ; app = official -> uses Rockstar's real Grand Theft Auto VI app on Discord.
 ;                   Clicking the game opens the real GTA VI page.
@@ -143,6 +143,6 @@ Vexar DiscordPort VI is a fork of **LeonidaCord** by Daimy. See [THIRD_PARTY_NOT
 
 MIT License, Copyright (c) 2026 Daimy. The full license text is in [LICENSE](LICENSE).
 
-This is an independent project. It is not affiliated with Rockstar Games, Discord, LeonidaCord, MiniXS, VODKA, or LarpCity. Bring your own copy of the game.
+This is an independent project. It is not affiliated with Rockstar Games, Discord, LeonidaCord, MiniXS, VODKA, LarpCity, or VIctory Bogdy. Bring your own copy of the game.
 
 PortWatch verification: `portwatch-verify-ddtcui1fa70r`
